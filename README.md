@@ -22,7 +22,7 @@ In chapter 7, section 7.1 (page 33), our team reported deploying the application
 
 ## Research publication
 
-Dattatray Gandhmal, Shweta Prakash Khandagale, Pooja Suryakant Hingamire, Laxmiputra Ravindra Birajdar, Nikhil Balasaheb Neel and Vedant Vikas Joshi. **Web App for Mental Health Assessment**. *International Research Journal of Modernization in Engineering Technology and Science*, 6(6), June 2024. [Journal archive, entry 591](https://www.irjmets.com/pastvolumeissue.php?keywor=&p=73&page=12).
+Dattatray Gandhmal(professor and guide), Shweta Prakash Khandagale, Pooja Suryakant Hingamire, Laxmiputra Ravindra Birajdar, Nikhil Balasaheb Neel and Vedant Vikas Joshi. **Web App for Mental Health Assessment**. *International Research Journal of Modernization in Engineering Technology and Science*, 6(6), June 2024. [Journal archive, entry 591](https://www.irjmets.com/pastvolumeissue.php?keywor=&p=73&page=12).
 
 **Paper ID** `IRJMETS60600029695` ? **Certificate issued** 19 June 2024
 
