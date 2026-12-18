@@ -1,0 +1,59 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+.envrc
+.npmrc
+# Dependencies and generated output
+node_modules/
+.next/
+build/
+dist/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+coverage/
+*.log
+# Original project archives and repository backups
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.bundle
+# Private user data and model artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.sqlite*-*
+*.sql
+*.bson
+*-symptoms.txt
+*.wav
+*.mp4
+*.webm
+*.mov
+*.m4a
+*.mp3
+*.ogg
+recordings/
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.hdf5
+data/
+train/
+upload/
+uploads/
+# Editor / OS
+.DS_Store
+Thumbs.db
