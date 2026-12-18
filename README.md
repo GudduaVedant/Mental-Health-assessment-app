@@ -8,6 +8,18 @@ How can a web application present questionnaire scores alongside predictions fro
 
 [Technical walkthrough](docs/architecture.md) · [ML evaluation and limitations](docs/model-review.md) · [Release checklist](docs/release.md)
 
+## The application in 2024
+
+These screenshots come from our final capstone dissertation, *Web App for Mental Health Assessment*, chapter 5, pages 26–29. Select any image to see the original resolution.
+
+| Home page · Figure 5.4 | Screening tools · Figure 5.5 |
+| --- | --- |
+| [![Home page with questionnaire and ML options](docs/screenshots/home.png)](docs/screenshots/home.png) | [![Dashboard with six screening tool choices](docs/screenshots/screening-tools.png)](docs/screenshots/screening-tools.png) |
+| **Login · Figure 5.2** | **Signup · Figure 5.3** |
+| [![Login page with blank username and password fields](docs/screenshots/login.png)](docs/screenshots/login.png) | [![Registration form with blank account fields](docs/screenshots/signup.png)](docs/screenshots/signup.png) |
+
+In chapter 7, section 7.1 (page 33), our team reported deploying the application and successfully using registration, login and feature navigation. The screenshots document the interface at that time. They do not establish current availability or model accuracy.
+
 ## Research publication
 
 Dattatray Gandhmal, Shweta Prakash Khandagale, Pooja Suryakant Hingamire, Laxmiputra Ravindra Birajdar, Nikhil Balasaheb Neel and Vedant Vikas Joshi. **Web App for Mental Health Assessment**. *International Research Journal of Modernization in Engineering Technology and Science*, 6(6), June 2024. [Journal archive, entry 591](https://www.irjmets.com/pastvolumeissue.php?keywor=&p=73&page=12).
