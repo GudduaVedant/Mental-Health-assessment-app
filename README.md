@@ -34,12 +34,12 @@ I’m **Vedant Vikas Joshi**, a member of the capstone team and a co-author of t
 
 ## Source map
 
-These paths refer to the private project archive. This commit contains documentation only.
+Browse the filtered 2024 source below. Start with the Python files to follow the ML workflows.
 
 | Directory | Start here |
 | --- | --- |
-| `mental-health-india/src` | `mental-health-india/src/App.jsx` and `mental-health-india/src/Components/ToolQuestions.jsx` |
-| `server` | `server/app.js` |
-| `AE68_DepressionDetectionUsingDeepLearning` | `AE68_DepressionDetectionUsingDeepLearning/main.py`, `AE68_DepressionDetectionUsingDeepLearning/supportFile.py` and `AE68_DepressionDetectionUsingDeepLearning/utils.py` |
+| [React frontend](mental-health-india/src) | [App.jsx](mental-health-india/src/App.jsx) and [ToolQuestions.jsx](mental-health-india/src/Components/ToolQuestions.jsx) |
+| [Node.js backend](server) | [app.js](server/app.js) |
+| [Python and Flask](AE68_DepressionDetectionUsingDeepLearning/) | [main.py](AE68_DepressionDetectionUsingDeepLearning/main.py), [supportFile.py](AE68_DepressionDetectionUsingDeepLearning/supportFile.py) and [utils.py](AE68_DepressionDetectionUsingDeepLearning/utils.py) |
 
 Model weights, training text, databases, recordings and selected assets are excluded. See the [release checklist](docs/release.md) for outstanding permissions and security checks.
