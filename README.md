@@ -55,3 +55,7 @@ Browse the filtered 2024 source below. Start with the Python files to follow the
 | [Python and Flask](AE68_DepressionDetectionUsingDeepLearning/) | [main.py](AE68_DepressionDetectionUsingDeepLearning/main.py), [supportFile.py](AE68_DepressionDetectionUsingDeepLearning/supportFile.py) and [utils.py](AE68_DepressionDetectionUsingDeepLearning/utils.py) |
 
 Model weights, training text, databases, recordings and selected assets are excluded. See the [release checklist](docs/release.md) for outstanding permissions and security checks.
+
+### Third-party templates
+
+The [templates folder](AE68_DepressionDetectionUsingDeepLearning/templates/) includes seven examples from [Start Bootstrap SB Admin 2](https://github.com/StartBootstrap/startbootstrap-sb-admin-2) under its [MIT license](AE68_DepressionDetectionUsingDeepLearning/templates/LICENSE-SB-Admin-2.txt). The 404, buttons, charts and four utilities pages are bundled design examples. They are separate from the capstone workflows shown above.
